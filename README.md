@@ -5,9 +5,9 @@ CSE @ Manipal University Jaipur | Building at the intersection of AI and Finance
 ---
 
 ### What I'm working on
-- Python & DSA fundamentals (freeCodeCamp)
-- Quantitative finance basics (Zerodha Varsity)
-- AI Agent systems (Google GenAI cohort)
+- Python & DSA fundamentals 
+- Quantitative finance basics 
+- AI Agent systems 
 - LeetCode problem solving
 
 ### Goals
